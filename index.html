@@ -150,9 +150,9 @@
             margin-right: 20px;
         }
         
-        /* Education Section */
+        /* Education & Experience Section */
         .education-item {
-            margin-bottom: 20px;
+            margin-bottom: 25px;
         }
         .education-item h3 {
             margin: 0;
@@ -168,6 +168,31 @@
         .education-item span {
             font-style: italic;
             color: #555;
+        }
+        /* --- NEW CSS FOR EXPERIENCE LIST --- */
+        .education-item ul {
+            margin-top: 10px;
+            padding-left: 20px;
+            font-size: 1rem;
+            color: #555;
+        }
+        .education-item li {
+            margin-bottom: 5px;
+        }
+        
+        /* --- NEW CSS FOR CERTIFICATIONS --- */
+        .cert-list {
+            list-style-type: none;
+            padding-left: 0;
+        }
+        .cert-list li {
+            background-color: var(--light-bg);
+            padding: 12px 15px;
+            border-radius: 5px;
+            margin-bottom: 10px;
+            font-size: 1.05rem;
+            color: var(--dark-text);
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
         }
 
         footer {
@@ -198,10 +223,11 @@
     <header>
         <h1>Nupur Bopche</h1>
         <p>M.Tech Information Technology Student @ NIT Raipur</p>
-        <p>Machine Learning | Computer Vision | Full-Stack Development | Software Engineering | IT</p>
+        <p>Machine Learning | Computer Vision | Web Development | Software Engineering | IT</p>
         <div class="social-links">
             <a href="https://www.linkedin.com/in/nupur-bopche-b91bb0200/" target="_blank">LinkedIn</a>
             <a href="https://github.com/Nupur-Bopche20" target="_blank">GitHub</a>
+            <a href="https://leetcode.com/u/Nupur_200320/" target="_blank">LeetCode</a>
             <a href="mailto:nupurbopche633@gmail.com">Email</a>
         </div>
     </header>
@@ -210,12 +236,9 @@
 
         <section id="about">
             <h2>About Me</h2>
-            <p>
-                I am a postgraduate M.Tech student at **NIT Raipur**, specializing in Information Technology. I hold a B.Tech in Computer Science and Engineering from **UIT Barkatullah University** and am a **GATE-qualified** scholar.
-            </p>
-            <p>
-                My current research is focused on developing a **Pest Identification and Recommendation System** using computer vision and deep learning models. I am passionate about building practical, data-driven solutions to complex, real-world problems.
-            </p>
+           <p>I am a postgraduate M.Tech student at NIT Raipur (GATE-qualified), specializing in Information Technology. With a strong foundation in Computer Science, I love to build and deploy complete software systems.
+
+I am currently developing a full-stack pest detection application, engineering the entire system from the Python-based REST API and computer vision model to the Android client app. I am passionate about building practical, scalable, and data-driven solutions to complex, real-world problems.</p>
         </section>
 
         <section id="skills">
@@ -226,8 +249,7 @@
                 <div class="skill-item">JavaScript</div>
                 <div class="skill-item">TensorFlow/PyTorch</div>
                 <div class="skill-item">OpenCV</div>
-                <div class="skill-item">Scikit-learn</div>
-                <div class="skill-item">Flask/</div>
+                <div class="skill-item">Flask</div>
                 <div class="skill-item">SQL (MySQL)</div>
                 <div class="skill-item">HTML/CSS</div>
                 <div class="skill-item">Git & GitHub</div>
@@ -240,7 +262,7 @@
 
                 <div class="project-card">
                     <h3>Pest Identification & Recommendation System</h3>
-                    <p>My M.Tech thesis project. Uses a hybrid CNN model for real-time pest detection on mobile and a Flask backend for recommending treatments.</p>
+                    <p> Built a scalable REST API using Flask to serve a hybrid PyTorch model. Developed an Android client app that consumes the API to provide real-time pest identification.</p>
                     <div class="project-tags">
                         <span>Python</span>
                         <span>TensorFlow</span>
@@ -249,37 +271,60 @@
                         <span>Android</span>
                     </div>
                     <div class="project-links">
-                        <a href="[link-to-your-pest-project-repo]" target="_blank">View on GitHub</a>
+                        <a href="https://github.com/Nupur-Bopche20/Pest-Detection-and-Recommendation-App" target="_blank">View on GitHub</a>
                     </div>
                 </div>
 
                 <div class="project-card">
                     <h3>Sign Language Detection</h3>
-                    <p>It stect sign language </p>
+                    <p> Developed a real-time sign language detection system using Python and computer vision libraries to
+ classify and translate hand gestures into text, facilitating communication for the hearing-impaired.  </p>
                     <div class="project-tags">
                         <span>ML</span>
-                        <span>[Tech 2]</span>
-                        <span>[Tech 3]</span>
+                        <span>Python</span>
+                        <span>Computer Vision</span>
                     </div>
                     <div class="project-links">
-                        <a href="[link-to-project-repo]" target="_blank">View on GitHub</a>
+                        <a href="https://github.com/Nupur-Bopche20/Sign-Language-Detection-using-ML" target="_blank">View on GitHub</a>
                         </div>
                 </div>
 
                 <div class="project-card">
                     <h3> House Rent Prediction using Machine Learning</h3>
-                    <p> Engineered a predictive model using various regression algorithms to forecast house rental prices with
- 80% accuracy based on property features and historical data</p>
+                    <p> A machine learning model (LightGBM) trained to predict house rent prices, with a Flask API and web interface.</p>
                     <div class="project-tags">
-                        <span>[Tech 1]</span>
-                        <span>[Tech 2]</span>
-                        <span>[Tech 3]</span>
+                        <span>Python</span>
+                        <span>Flask</span>
+                        <span>LightGBM</span>
                     </div>
                     <div class="project-links">
-                        <a href="[link-to-project-repo]" target="_blank">View on GitHub</a>
+                        <a href="https://github.com/Nupur-Bopche20/House-Rent-Prediction-" target="_blank">View on GitHub</a>
                     </div>
                 </div>
 
+            </div>
+        </section>
+        
+        <section id="experience">
+            <h2>Experience</h2>
+            <div class="education-item">
+                <h3>Clifford Chance Cyber Security Global Job Simulation</h3>
+                <p>Clifford Chance (via Forage)</p>
+                <span>June 2025</span>
+                <ul>
+                    <li>Advised on ICO Dawn Raid response for a fast-growing online travel company.</li>
+                    <li>Guided a major eCommerce client on GDPR-compliant stakeholder notifications after a data breach.</li>
+                    <li>Developed defensive strategies for a data centre client to respond effectively to breaches.</li>
+                </ul>
+            </div>
+            <div class="education-item">
+                <h3>Virtual Internship Program</h3>
+                <p>BharatIntern</p>
+                <span>Oct 2023 - Nov 2023</span>
+                 <ul>
+                    <li>Developed three web applications (Portfolio, Netflix Clone, Temperature Converter) using HTML, CSS, and JavaScript.</li>
+                    <li>Implemented responsive layouts with modern CSS (Flexbox, Grid) and created dynamic functionality via DOM manipulation.</li>
+                </ul>
             </div>
         </section>
 
@@ -295,6 +340,20 @@
                 <p>University Institute of Technology (UIT), Barkatullah University</p>
                 <span>2020 - 2024</span>
             </div>
+        </section>
+        
+        <section id="certifications">
+            <h2>Certifications & Achievements</h2>
+            <ul class="cert-list">
+                <li><b>GATE-2024:</b> Qualified</li>
+                <li><b>Data Structures & Algorithms:</b> Solved 193+ problems on LeetCode</li>
+                <li><b>ISRO:</b> Sensing & Digital Image Analysis</li>
+                <li><b>TCS/Forage:</b> Cyber Security Analyst Job Simulation</li>
+                <li><b>Coursera:</b> Introduction to Python</li>
+                <li><b>CISCO:</b> Introduction to Cyber Security</li>
+                <li><b>NIT Raipur:</b> AICTE 2024 - Pre-conference Workshop on "Generative AI"</li>
+                <li><b>International Conference on RTCSET-2024:</b> Research Paper presented on House Rent Prediction</li>
+            </ul>
         </section>
 
     </div>
