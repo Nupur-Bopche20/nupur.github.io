@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nupur Bopche Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #0d47a1; /* Dark Blue */
+            --secondary-color: #1976d2; /* Medium Blue */
+            --light-bg: #f4f7f6;
+            --dark-text: #333;
+            --light-text: #ffffff;
+            --card-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        body {
+            font-family: 'Roboto', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--light-bg);
+            color: var(--dark-text);
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        header {
+            background-color: var(--primary-color);
+            color: var(--light-text);
+            padding: 4rem 2rem;
+            text-align: center;
+            border-bottom-left-radius: 15px;
+            border-bottom-right-radius: 15px;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.8rem;
+            font-weight: 700;
+        }
+        header p {
+            font-size: 1.3rem;
+            margin: 10px 0 0;
+            font-weight: 300;
+        }
+        .social-links {
+            margin-top: 20px;
+        }
+        .social-links a {
+            color: var(--light-text);
+            text-decoration: none;
+            margin: 0 12px;
+            font-size: 1.1rem;
+            font-weight: 700;
+            transition: opacity 0.3s;
+        }
+        .social-links a:hover {
+            opacity: 0.8;
+        }
+        section {
+            padding: 40px 20px;
+            margin-top: 30px;
+            background-color: #ffffff;
+            border-radius: 8px;
+            box-shadow: var(--card-shadow);
+        }
+        h2 {
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--primary-color);
+            border-bottom: 3px solid var(--secondary-color);
+            padding-bottom: 10px;
+            margin-bottom: 30px;
+        }
+        
+        /* About Section */
+        #about p {
+            font-size: 1.1rem;
+        }
+
+        /* Skills Section */
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 15px;
+        }
+        .skill-item {
+            background-color: var(--light-bg);
+            padding: 15px;
+            border-radius: 5px;
+            text-align: center;
+            font-weight: 700;
+            color: var(--secondary-color);
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+        }
+        
+        /* Projects Section */
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+        }
+        .project-card {
+            background: #ffffff;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: var(--card-shadow);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+        }
+        .project-card h3 {
+            font-size: 1.4rem;
+            color: var(--primary-color);
+            margin: 0;
+            padding: 20px 20px 10px 20px;
+        }
+        .project-card p {
+            padding: 0 20px 15px 20px;
+            margin-bottom: 0;
+            font-size: 1rem;
+        }
+        .project-tags {
+            padding: 0 20px 15px 20px;
+        }
+        .project-tags span {
+            display: inline-block;
+            background-color: var(--secondary-color);
+            color: var(--light-text);
+            padding: 5px 10px;
+            border-radius: 15px;
+            font-size: 0.8rem;
+            font-weight: 700;
+            margin: 5px 5px 0 0;
+        }
+        .project-links {
+            background-color: var(--light-bg);
+            padding: 15px 20px;
+            border-top: 1px solid #eee;
+        }
+        .project-links a {
+            text-decoration: none;
+            font-weight: 700;
+            color: var(--primary-color);
+            margin-right: 20px;
+        }
+        
+        /* Education Section */
+        .education-item {
+            margin-bottom: 20px;
+        }
+        .education-item h3 {
+            margin: 0;
+            font-size: 1.4rem;
+            color: var(--dark-text);
+        }
+        .education-item p {
+            margin: 5px 0;
+            font-size: 1.1rem;
+            color: var(--secondary-color);
+            font-weight: 700;
+        }
+        .education-item span {
+            font-style: italic;
+            color: #555;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            margin-top: 30px;
+            color: #777;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                padding: 2.5rem 1rem;
+            }
+            header h1 {
+                font-size: 2.2rem;
+            }
+            header p {
+                font-size: 1.1rem;
+            }
+            h2 {
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Nupur Bopche</h1>
+        <p>M.Tech Information Technology Student @ NIT Raipur</p>
+        <p>Machine Learning | Computer Vision | Full-Stack Development | Software Engineering | IT</p>
+        <div class="social-links">
+            <a href="https://www.linkedin.com/in/nupur-bopche-b91bb0200/" target="_blank">LinkedIn</a>
+            <a href="https://github.com/Nupur-Bopche20" target="_blank">GitHub</a>
+            <a href="mailto:nupurbopche633@gmail.com">Email</a>
+        </div>
+    </header>
+
+    <div class="container">
+
+        <section id="about">
+            <h2>About Me</h2>
+            <p>
+                I am a postgraduate M.Tech student at **NIT Raipur**, specializing in Information Technology. I hold a B.Tech in Computer Science and Engineering from **UIT Barkatullah University** and am a **GATE-qualified** scholar.
+            </p>
+            <p>
+                My current research is focused on developing a **Pest Identification and Recommendation System** using computer vision and deep learning models. I am passionate about building practical, data-driven solutions to complex, real-world problems.
+            </p>
+        </section>
+
+        <section id="skills">
+            <h2>My Technical Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-item">Python</div>
+                <div class="skill-item">C/C++</div>
+                <div class="skill-item">JavaScript</div>
+                <div class="skill-item">TensorFlow/PyTorch</div>
+                <div class="skill-item">OpenCV</div>
+                <div class="skill-item">Scikit-learn</div>
+                <div class="skill-item">Flask/</div>
+                <div class="skill-item">SQL (MySQL)</div>
+                <div class="skill-item">HTML/CSS</div>
+                <div class="skill-item">Git & GitHub</div>
+            </div>
+        </section>
+
+        <section id="projects">
+            <h2>My Projects</h2>
+            <div class="project-grid">
+
+                <div class="project-card">
+                    <h3>Pest Identification & Recommendation System</h3>
+                    <p>My M.Tech thesis project. Uses a hybrid CNN model for real-time pest detection on mobile and a Flask backend for recommending treatments.</p>
+                    <div class="project-tags">
+                        <span>Python</span>
+                        <span>TensorFlow</span>
+                        <span>CNN</span>
+                        <span>Flask</span>
+                        <span>Android</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="[link-to-your-pest-project-repo]" target="_blank">View on GitHub</a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <h3>Sign Language Detection</h3>
+                    <p>It stect sign language </p>
+                    <div class="project-tags">
+                        <span>ML</span>
+                        <span>[Tech 2]</span>
+                        <span>[Tech 3]</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="[link-to-project-repo]" target="_blank">View on GitHub</a>
+                        </div>
+                </div>
+
+                <div class="project-card">
+                    <h3> House Rent Prediction using Machine Learning</h3>
+                    <p> Engineered a predictive model using various regression algorithms to forecast house rental prices with
+ 80% accuracy based on property features and historical data</p>
+                    <div class="project-tags">
+                        <span>[Tech 1]</span>
+                        <span>[Tech 2]</span>
+                        <span>[Tech 3]</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="[link-to-project-repo]" target="_blank">View on GitHub</a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="education">
+            <h2>Education</h2>
+            <div class="education-item">
+                <h3>M.Tech, Information Technology</h3>
+                <p>National Institute of Technology (NIT), Raipur</p>
+                <span>2024 - Present</span>
+            </div>
+            <div class="education-item">
+                <h3>B.Tech, Computer Science & Engineering</h3>
+                <p>University Institute of Technology (UIT), Barkatullah University</p>
+                <span>2020 - 2024</span>
+            </div>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Nupur Bopche. Built with HTML, CSS, and ❤️.</p>
+    </footer>
+
+</body>
+</html>
